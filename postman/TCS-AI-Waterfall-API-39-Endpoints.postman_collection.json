@@ -1,0 +1,369 @@
+{
+  "info": {
+    "name": "TCS AI Waterfall Onboarding Service - All 39 Endpoints",
+    "description": "Complete API collection for AI-Enhanced Waterfall Team Member Onboarding System by Sumit Pawar (ID: 2221090)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://localhost:8080/api",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "User Management (7 endpoints)",
+      "item": [
+        {
+          "name": "1. Register User (AI Skill Analysis)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"username\": \"john.doe\",\n  \"email\": \"john.doe@tcs.com\",\n  \"password\": \"SecurePass123!\",\n  \"firstName\": \"John\",\n  \"lastName\": \"Doe\",\n  \"technicalSkills\": \"Java, Spring Boot, MySQL, REST APIs\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/users/register",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "users",
+                "register"
+              ]
+            }
+          }
+        },
+        {
+          "name": "2. Login User (AI Anomaly Detection)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"username\": \"john.doe\",\n  \"password\": \"SecurePass123!\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/users/login",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "users",
+                "login"
+              ]
+            }
+          }
+        },
+        {
+          "name": "3. Get All Users (AI Categorization)",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{base_url}}/users",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "users"
+              ]
+            }
+          }
+        },
+        {
+          "name": "4. Get User by ID (AI Recommendations)",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{base_url}}/users/1",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "users",
+                "1"
+              ]
+            }
+          }
+        },
+        {
+          "name": "5. Update User (AI Re-analysis)",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"firstName\": \"John Updated\",\n  \"lastName\": \"Doe Updated\",\n  \"technicalSkills\": \"Java, Spring Boot, MySQL, Docker, Kubernetes\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/users/1",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "users",
+                "1"
+              ]
+            }
+          }
+        },
+        {
+          "name": "6. Delete User (AI Impact Analysis)",
+          "request": {
+            "method": "DELETE",
+            "url": {
+              "raw": "{{base_url}}/users/1",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "users",
+                "1"
+              ]
+            }
+          }
+        },
+        {
+          "name": "7. Search Users (AI Matching)",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{base_url}}/users/search?query=Java Spring",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "users",
+                "search"
+              ],
+              "query": [
+                {
+                  "key": "query",
+                  "value": "Java Spring"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Codebase Analysis (6 endpoints)",
+      "item": [
+        {
+          "name": "30. Analyze Codebase",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{base_url}}/codebase/analyze",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "codebase",
+                "analyze"
+              ]
+            }
+          }
+        },
+        {
+          "name": "31. Get Business Logic Gaps",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{base_url}}/codebase/gaps?projectName=TCS-Project",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "codebase",
+                "gaps"
+              ]
+            }
+          }
+        },
+        {
+          "name": "32. Generate Code",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{base_url}}/codebase/generate",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "codebase",
+                "generate"
+              ]
+            }
+          }
+        },
+        {
+          "name": "33. Extract Documentation",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{base_url}}/codebase/documentation/extract?filePath=UserService.java",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "codebase",
+                "documentation",
+                "extract"
+              ]
+            }
+          }
+        },
+        {
+          "name": "34. Generate Prototype",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{base_url}}/codebase/prototype/generate",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "codebase",
+                "prototype",
+                "generate"
+              ]
+            }
+          }
+        },
+        {
+          "name": "35. Map Dependencies",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{base_url}}/codebase/dependencies/map?projectName=TCS-Project",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "codebase",
+                "dependencies",
+                "map"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Department & Role Management (10 endpoints)",
+      "item": [
+        {
+          "name": "8. Create Department",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{base_url}}/department",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "department"
+              ]
+            }
+          }
+        },
+        {
+          "name": "9. Get All Departments",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{base_url}}/department",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "department"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Task & Workflow Management (8 endpoints)",
+      "item": [
+        {
+          "name": "25. Create Task",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{base_url}}/task",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "task"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Document Management (4 endpoints)",
+      "item": [
+        {
+          "name": "22. Upload Document",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{base_url}}/document/upload",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "document",
+                "upload"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Audit & Reporting (4 endpoints)",
+      "item": [
+        {
+          "name": "29. Get Audit Logs",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{base_url}}/audit/logs",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "audit",
+                "logs"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
